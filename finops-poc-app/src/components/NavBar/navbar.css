@@ -1,0 +1,85 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 18px;
+    background: #0b1220;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar__brandLink {
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 0.2px;
+}
+
+.navbar__nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar__dropdown {
+    position: relative;
+}
+
+.navbar__dropButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 10px 12px;
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+.navbar__dropButton:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.navbar__chev {
+    display: inline-block;
+    transition: transform 150ms ease;
+}
+
+.navbar__chev.open {
+    transform: rotate(180deg);
+}
+
+.navbar__menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 10px);
+
+    min-width: 180px;
+    background: #111a2d;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.navbar__menuItem {
+    display: block;
+    padding: 12px 14px;
+
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.navbar__menuItem:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
